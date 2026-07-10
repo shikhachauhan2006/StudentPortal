@@ -1,0 +1,9 @@
+package net.javaguides.hibernate.util;
+
+public class HibernateUtil {
+	
+	
+	
+
+	
+}
